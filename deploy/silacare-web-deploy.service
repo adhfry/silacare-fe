@@ -1,0 +1,13 @@
+[Unit]
+Description=Pasang SiLaCare bila ada commit baru yang lulus CI
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=silacare-web
+Group=silacare-web
+Environment=HOME=/var/lib/silacare-web
+ExecStart=/usr/local/sbin/silacare-web-deploy
+TimeoutStartSec=20min
+Nice=10
