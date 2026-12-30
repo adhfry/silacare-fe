@@ -1,0 +1,396 @@
+[
+  {
+    "key": "akun",
+    "title": {
+      "id": "Membuat dan masuk ke akun",
+      "en": "Create your account and sign in"
+    },
+    "intro": {
+      "id": "Pernah berobat ke Labkesda atau belum, pendaftarannya lewat tombol yang sama.",
+      "en": "Whether or not you have visited Labkesda before, you start from the same button."
+    },
+    "notes": [],
+    "steps": [
+      {
+        "img": "akun-1",
+        "title": {
+          "id": "Tekan Daftar Akun",
+          "en": "Tap Register"
+        },
+        "text": {
+          "id": "Buka silacare.labkesdasumenep.id, lalu tekan tombol Daftar Akun SiLACARE.",
+          "en": "Open silacare.labkesdasumenep.id and tap Daftar Akun SiLACARE."
+        }
+      },
+      {
+        "img": "akun-2",
+        "title": {
+          "id": "Isi NIK dan nomor HP",
+          "en": "Enter your ID and phone number"
+        },
+        "text": {
+          "id": "Ketik 16 angka NIK sesuai KTP dan nomor HP yang aktif di WhatsApp, lalu tekan Lanjutkan.",
+          "en": "Type the 16-digit ID number (NIK) and a phone number that has WhatsApp, then tap Lanjutkan."
+        }
+      },
+      {
+        "img": "akun-3",
+        "title": {
+          "id": "Pasien lama: masukkan kode OTP",
+          "en": "Returning patient: enter the OTP"
+        },
+        "text": {
+          "id": "Kode 6 angka dikirim lewat WhatsApp. Ketik kodenya lalu tekan Verifikasi. Bila nomor lama tidak aktif, tekan Klaim lewat Email.",
+          "en": "A 6-digit code arrives on WhatsApp. Type it and tap Verifikasi. If your old number is inactive, tap Klaim lewat Email."
+        }
+      },
+      {
+        "img": "akun-4",
+        "title": {
+          "id": "Pasien lama: buat kata sandi",
+          "en": "Returning patient: set a password"
+        },
+        "text": {
+          "id": "Isi kata sandi minimal 8 karakter dua kali, lalu tekan Aktifkan Akun.",
+          "en": "Enter a password of at least 8 characters twice, then tap Aktifkan Akun."
+        }
+      },
+      {
+        "img": "akun-5",
+        "title": {
+          "id": "Pasien baru: foto KTP",
+          "en": "New patient: photograph your ID card"
+        },
+        "text": {
+          "id": "Bila NIK belum terdaftar, foto KTP lewat Kamera atau Galeri. Tidak punya KTP? Tekan Tidak Memiliki KTP.",
+          "en": "If your ID number is not registered, photograph your ID card. No card? Tap Tidak Memiliki KTP."
+        }
+      },
+      {
+        "img": "akun-6",
+        "title": {
+          "id": "Pasien baru: lengkapi data",
+          "en": "New patient: complete your details"
+        },
+        "text": {
+          "id": "Periksa data, isi alamat dan kata sandi, lalu tekan Daftar Sekarang.",
+          "en": "Check your details, add your address and a password, then tap Daftar Sekarang."
+        }
+      },
+      {
+        "img": "akun-7",
+        "title": {
+          "id": "Masuk di lain waktu",
+          "en": "Signing in later"
+        },
+        "text": {
+          "id": "Ketik nomor HP dan kata sandi, lalu tekan Masuk.",
+          "en": "Type your phone number and password, then tap Masuk."
+        }
+      }
+    ]
+  },
+  {
+    "key": "antrean",
+    "title": {
+      "id": "Antrean online",
+      "en": "Online queue"
+    },
+    "intro": {
+      "id": "Pilih jadwal dari rumah, datang sesuai jam, lalu bayar tunai di Labkesda.",
+      "en": "Choose a time from home, arrive on schedule and pay in cash at Labkesda."
+    },
+    "notes": [],
+    "steps": [
+      {
+        "img": "antrean-1",
+        "title": {
+          "id": "Buka Antrean Online",
+          "en": "Open the online queue"
+        },
+        "text": {
+          "id": "Di Beranda, tekan Antrean Online.",
+          "en": "On the home screen, tap Antrean Online."
+        }
+      },
+      {
+        "img": "antrean-2",
+        "title": {
+          "id": "Buat janji baru",
+          "en": "Make a new booking"
+        },
+        "text": {
+          "id": "Tekan Buat Janji Baru.",
+          "en": "Tap Buat Janji Baru."
+        }
+      },
+      {
+        "img": "antrean-3",
+        "title": {
+          "id": "Pilih tanggal, jam, dan pemeriksaan",
+          "en": "Pick a date, time and tests"
+        },
+        "text": {
+          "id": "Isi tanggal dan jam kedatangan, lalu pilih pemeriksaan.",
+          "en": "Enter your arrival date and time, then choose the tests."
+        }
+      },
+      {
+        "img": "antrean-4",
+        "title": {
+          "id": "Konfirmasi janji",
+          "en": "Confirm the booking"
+        },
+        "text": {
+          "id": "Periksa totalnya, lalu tekan Konfirmasi Janji.",
+          "en": "Check the total, then tap Konfirmasi Janji."
+        }
+      },
+      {
+        "img": "antrean-5",
+        "title": {
+          "id": "Tunjukkan QR saat datang",
+          "en": "Show the QR code when you arrive"
+        },
+        "text": {
+          "id": "Janji Anda tampil beserta nomor antrean dan kode QR. Tunjukkan kepada petugas saat tiba.",
+          "en": "Your booking shows a queue number and QR code. Show it to the staff when you arrive."
+        }
+      }
+    ]
+  },
+  {
+    "key": "home-care",
+    "title": {
+      "id": "Home care: diperiksa di rumah",
+      "en": "Home care: tests at home"
+    },
+    "intro": {
+      "id": "Petugas datang mengambil sampel. Untuk wilayah daratan Kabupaten Sumenep, kunjungan mulai pukul 08.00 sampai 20.00 WIB. Menu ini bisa dipakai setelah layanan dibuka.",
+      "en": "An officer comes to take your sample. For mainland Sumenep Regency, visits start between 08:00 and 20:00 WIB. The menu works once the service is opened."
+    },
+    "notes": [],
+    "steps": [
+      {
+        "img": "hc-1",
+        "title": {
+          "id": "Buka menu Home Care",
+          "en": "Open Home Care"
+        },
+        "text": {
+          "id": "Di Beranda, tekan Home Care.",
+          "en": "On the home screen, tap Home Care."
+        }
+      },
+      {
+        "img": "hc-2",
+        "title": {
+          "id": "Mulai pengajuan",
+          "en": "Start a request"
+        },
+        "text": {
+          "id": "Tekan Ajukan pemeriksaan di rumah.",
+          "en": "Tap Ajukan pemeriksaan di rumah."
+        }
+      },
+      {
+        "img": "hc-3",
+        "title": {
+          "id": "Pilih pemeriksaan",
+          "en": "Choose the tests"
+        },
+        "text": {
+          "id": "Centang pemeriksaan yang diperlukan, lalu tekan Lanjut.",
+          "en": "Tick the tests you need, then tap Lanjut."
+        }
+      },
+      {
+        "img": "hc-4",
+        "title": {
+          "id": "Isi alamat",
+          "en": "Enter your address"
+        },
+        "text": {
+          "id": "Pilih kecamatan dan desa, tulis alamat beserta patokan, pastikan nomor WhatsApp benar, lalu tekan Lanjut.",
+          "en": "Pick district and village, write the address with a landmark, check your WhatsApp number, then tap Lanjut."
+        }
+      },
+      {
+        "img": "hc-5",
+        "title": {
+          "id": "Pilih tanggal dan jam",
+          "en": "Pick a date and time"
+        },
+        "text": {
+          "id": "Tekan tanggal, lalu jam kunjungan, lalu Lanjut.",
+          "en": "Tap a date, then a visit time, then Lanjut."
+        }
+      },
+      {
+        "img": "hc-6",
+        "title": {
+          "id": "Periksa lalu kirim",
+          "en": "Review and send"
+        },
+        "text": {
+          "id": "Centang persetujuan, lalu tekan Kirim permohonan.",
+          "en": "Tick the consent box, then tap Kirim permohonan."
+        }
+      },
+      {
+        "img": "hc-7",
+        "title": {
+          "id": "Tunggu konfirmasi",
+          "en": "Wait for confirmation"
+        },
+        "text": {
+          "id": "Status Permohonan terkirim. Petugas akan menghubungi lewat WhatsApp. Anda masih bisa membatalkan.",
+          "en": "The status shows your request was sent. An officer contacts you on WhatsApp. You can still cancel."
+        }
+      },
+      {
+        "img": "hc-8",
+        "title": {
+          "id": "Jadwal dikonfirmasi",
+          "en": "Visit confirmed"
+        },
+        "text": {
+          "id": "Total biaya dan nama petugas sudah tampil. Siapkan KTP dan pembayaran tunai atau QRIS.",
+          "en": "The total cost and officer name are shown. Have your ID card and cash or QRIS ready."
+        }
+      }
+    ]
+  },
+  {
+    "key": "hasil",
+    "title": {
+      "id": "Melihat hasil pemeriksaan",
+      "en": "View your results"
+    },
+    "intro": {
+      "id": "Hasil muncul setelah diperiksa dan disetujui petugas.",
+      "en": "Results appear after they are checked and approved."
+    },
+    "notes": [],
+    "steps": [
+      {
+        "img": "hasil-1",
+        "title": {
+          "id": "Buka Riwayat",
+          "en": "Open History"
+        },
+        "text": {
+          "id": "Tekan Riwayat di bagian bawah layar.",
+          "en": "Tap Riwayat at the bottom of the screen."
+        }
+      },
+      {
+        "img": "hasil-2",
+        "title": {
+          "id": "Pilih pemeriksaan",
+          "en": "Choose a visit"
+        },
+        "text": {
+          "id": "Tekan tanggal pemeriksaan yang ingin dilihat.",
+          "en": "Tap the visit you want to see."
+        }
+      },
+      {
+        "img": "hasil-3",
+        "title": {
+          "id": "Unduh PDF resmi",
+          "en": "Download the official PDF"
+        },
+        "text": {
+          "id": "Tekan Lihat / Unduh PDF Resmi. Bawa hasilnya ke dokter untuk dinilai.",
+          "en": "Tap Lihat / Unduh PDF Resmi. Take the results to your doctor."
+        }
+      }
+    ]
+  },
+  {
+    "key": "cfd",
+    "title": {
+      "id": "Pemeriksaan gratis Car Free Day",
+      "en": "Free Car Free Day checks"
+    },
+    "intro": {
+      "id": "Setiap Minggu mulai pukul 07.00 di Taman Bunga, depan Gedung MPP.",
+      "en": "Every Sunday from 07:00 at Taman Bunga, in front of the MPP building."
+    },
+    "notes": [
+      {
+        "id": "Pilih satu pemeriksaan tambahan per kunjungan: asam urat atau kolesterol.",
+        "en": "Choose one extra test per visit: uric acid or cholesterol."
+      },
+      {
+        "id": "Gula darah dan tekanan darah selalu disertakan.",
+        "en": "Blood sugar and blood pressure are always included."
+      },
+      {
+        "id": "Setiap jenis pemeriksaan berjeda 28 hari. Kuota harian terbatas.",
+        "en": "Each test type has a 28-day interval. Daily slots are limited."
+      }
+    ],
+    "steps": [
+      {
+        "img": "cfd-1",
+        "title": {
+          "id": "Tekan Daftar CFD",
+          "en": "Tap the CFD button"
+        },
+        "text": {
+          "id": "Di halaman awal, tekan Daftar Pemeriksaan Gratis CFD.",
+          "en": "On the first screen, tap Daftar Pemeriksaan Gratis CFD."
+        }
+      },
+      {
+        "img": "cfd-2",
+        "title": {
+          "id": "Isi NIK",
+          "en": "Enter your ID number"
+        },
+        "text": {
+          "id": "Masukkan NIK untuk mengecek apakah Anda bisa diperiksa, lalu ikuti petunjuknya.",
+          "en": "Enter your ID number to check eligibility, then follow the prompts."
+        }
+      }
+    ]
+  },
+  {
+    "key": "data",
+    "title": {
+      "id": "Melengkapi data diri",
+      "en": "Complete your profile"
+    },
+    "intro": {
+      "id": "Data yang lengkap mempercepat pelayanan. Perubahan diperiksa petugas lebih dulu.",
+      "en": "Complete data speeds up service. Changes are reviewed by staff first."
+    },
+    "notes": [],
+    "steps": [
+      {
+        "img": "data-1",
+        "title": {
+          "id": "Buka Akun",
+          "en": "Open your account"
+        },
+        "text": {
+          "id": "Di halaman Akun, tekan Update Informasi Pasien.",
+          "en": "On the Akun page, tap Update Informasi Pasien."
+        }
+      },
+      {
+        "img": "data-2",
+        "title": {
+          "id": "Lengkapi dan ajukan",
+          "en": "Fill in and submit"
+        },
+        "text": {
+          "id": "Isi data yang masih kosong, lalu ajukan perubahan di bagian bawah.",
+          "en": "Fill in the missing fields, then submit at the bottom."
+        }
+      }
+    ]
+  }
+]

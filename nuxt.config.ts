@@ -39,7 +39,7 @@ export default defineNuxtConfig({
     workbox: {
       // Halaman dashboard berisi data pribadi pasien -- JANGAN pernah
       // disimpan ke cache offline service worker.
-      navigateFallbackDenylist: [/^\/dashboard/],
+      navigateFallbackDenylist: [/^\/dashboard/, /\.pdf$/],
       globPatterns: ['**/*.{js,css,html,png,svg,ico}'],
     },
     client: {

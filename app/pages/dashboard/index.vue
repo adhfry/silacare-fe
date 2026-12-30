@@ -254,8 +254,8 @@ const kategoriLabel: Record<string, string> = { asam_urat: 'Asam Urat', choleste
         <BookOpen class="size-4.5" />
       </div>
       <div class="min-w-0 flex-1">
-        <p class="text-sm font-semibold text-neutral-800">Panduan Antrean Online</p>
-        <p class="text-xs text-neutral-400">Cara aktivasi akun, antrean, dan pemeriksaan CFD</p>
+        <p class="text-sm font-semibold text-neutral-800">Panduan SiLACARE</p>
+        <p class="text-xs text-neutral-400">Panduan bergambar: antrean, home care, hasil, dan CFD</p>
       </div>
       <ChevronRight class="size-4 shrink-0 text-neutral-300" />
     </NuxtLink>

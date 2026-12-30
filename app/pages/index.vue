@@ -85,7 +85,7 @@ const features = [
         Sudah punya akun? <span class="text-primary-600">Masuk</span>
       </NuxtLink>
       <NuxtLink to="/panduan" class="flex items-center justify-center gap-1.5 text-center text-xs font-medium text-neutral-400">
-        <BookOpen class="size-3.5" /> Panduan Antrean Online
+        <BookOpen class="size-3.5" /> Panduan SiLACARE
       </NuxtLink>
     </div>
   </div>
